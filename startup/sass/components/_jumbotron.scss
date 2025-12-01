@@ -1,0 +1,16 @@
+@use '../base' as *;
+.jumbotron{
+    padding: 128px 16px;
+    color: #000;
+    background-color: #f1f1f1;
+    h3{
+        font-size: map-get($fontsize , h3);
+    }
+    p{
+        font-size: map-get($fontsize, para);
+    }
+    a{
+        @include  buttons(black, white, 200px);
+        font-size: map-get($fontsize , para );
+    }
+}

@@ -1,0 +1,30 @@
+@use "../base" as *;
+
+#aboutus {
+    padding: 128px 16px;
+    margin-top: 100px;
+    h3 {
+        font-size: map-get($fontsize , h3);
+        color: rgb(0, 0, 0);
+    }
+
+    .aboutus {
+        p.p-subtitle {
+            font-size: map-get($fontsize, para-subtitle);
+        }
+
+        i.fa {
+            font-size: map-get($fontsize, fa-about);
+
+        }
+        p.fa-subtitle{
+            font-size: map-get($fontsize , fa-subtitle );
+        }
+        p.p-about{
+            font-size: map-get($fontsize , para);
+        }
+    }
+
+
+}
+

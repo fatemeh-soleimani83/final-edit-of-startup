@@ -1,0 +1,43 @@
+@use '../base/' as *;
+
+.navbar-brand {
+    display: inline-block;
+    border: none;
+    text-decoration: none;
+    letter-spacing: 2px;
+    color: map-get($dark-theme, nav-link);
+    cursor: pointer;
+    transition: 0.3s;
+
+
+    &:hover {
+        background-color: map-get($dark-theme, nav-hover);
+        color: black;
+    }
+}
+
+.navbar {
+    display: flex;
+}
+
+a {
+    font-size: map-get($fontsize , menu);
+}
+
+#nav-btn .nav-item {
+    border: none;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    font-weight: normal;
+    margin-right: 0px;
+    transition: 0.3s;
+    cursor: pointer;
+    font-size: map-get($fontsize, menu);
+    color: map-get($dark-theme, nav-link);
+
+    &:hover {
+        background-color: map-get($dark-theme, nav-hover);
+        color: black;
+    }
+}
